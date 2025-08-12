@@ -1,0 +1,602 @@
+/* my website */
+
+position: relative;
+width: 599px;
+height: 298px;
+
+background: #000000;
+
+
+/* Rectangle 1 */
+
+position: absolute;
+width: 540px;
+height: 44px;
+left: 21px;
+top: 0px;
+
+background: #0000FF;
+
+
+/* recent */
+
+position: absolute;
+width: 53px;
+height: 19px;
+left: 408px;
+top: 10px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 900;
+font-size: 16px;
+line-height: 19px;
+
+color: #FFFFFF;
+
+
+
+/* contact us */
+
+position: absolute;
+width: 86px;
+height: 19px;
+left: 300px;
+top: 10px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 900;
+font-size: 16px;
+line-height: 19px;
+
+color: #FFFFFF;
+
+
+
+/* Rectangle 2 */
+
+position: absolute;
+width: 599px;
+height: 53px;
+left: 0px;
+top: 245px;
+
+background: #FFFF00;
+
+
+/* this is my portfolio@2025 evariste bapfekurera: */
+
+position: absolute;
+width: 385px;
+height: 19px;
+left: 22px;
+top: 273px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 900;
+font-size: 16px;
+line-height: 19px;
+
+color: #000000;
+
+
+
+/* follow me on: */
+
+position: absolute;
+width: 106px;
+height: 19px;
+left: 415px;
+top: 257px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 900;
+font-size: 16px;
+line-height: 19px;
+
+color: #000000;
+
+
+
+/* Rectangle 3 */
+
+position: absolute;
+width: 10px;
+height: 5px;
+left: 569px;
+top: 294px;
+
+background: #D9D9D9;
+
+
+/* download 1 */
+
+position: absolute;
+width: 41px;
+height: 41px;
+left: 529px;
+top: 252px;
+
+background: url(download.jpg);
+
+
+/* Group 1 */
+
+position: absolute;
+width: 478px;
+height: 19px;
+left: 61px;
+top: 10px;
+
+
+
+/* home */
+
+position: absolute;
+width: 46px;
+height: 19px;
+left: 61px;
+top: 10px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 900;
+font-size: 16px;
+line-height: 19px;
+
+color: #FFFFFF;
+
+
+
+/* service */
+
+position: absolute;
+width: 61px;
+height: 19px;
+left: 129px;
+top: 10px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 900;
+font-size: 16px;
+line-height: 19px;
+
+color: #FFFFFF;
+
+
+
+/* about us */
+
+position: absolute;
+width: 70px;
+height: 19px;
+left: 212px;
+top: 10px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 900;
+font-size: 16px;
+line-height: 19px;
+
+color: #FFFFFF;
+
+
+
+/* search */
+
+position: absolute;
+width: 56px;
+height: 19px;
+left: 483px;
+top: 10px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 900;
+font-size: 16px;
+line-height: 19px;
+
+color: #FFFFFF;
+
+
+
+/* Evariste BAPFEKURERA */
+
+position: absolute;
+width: 190px;
+height: 19px;
+left: 83px;
+top: 64px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 900;
+font-size: 16px;
+line-height: 19px;
+
+color: #FFFFFF;
+
+
+
+/* Ellipse 1 */
+
+position: absolute;
+width: 140px;
+height: 153px;
+left: 399px;
+top: 53px;
+
+background: url(IMG_20250808_132057_731);
+
+
+/* hello guys, I am evariste bapfekurera from burundi country I would like tell every one my experience about designing web site and creating a website in few weeks,so in simply words I can say I am good at in programming language like c++,c#, python,java,javascript,microsoft visual basic 6.0,and also creating a website by using html,css and even js. so thanks for your concerning to following on */
+
+position: absolute;
+width: 362px;
+height: 105px;
+left: 35px;
+top: 99px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 700;
+font-size: 12px;
+line-height: 15px;
+
+color: #FFFFFF;
+
+
+
+/* work with: */
+
+position: absolute;
+width: 62px;
+height: 15px;
+left: 14px;
+top: 216px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 700;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+color: #FFA500;
+
+
+
+/* Rectangle 4 */
+
+position: absolute;
+width: 55px;
+height: 27px;
+left: 81px;
+top: 211px;
+
+background: #0000FF;
+
+
+/* clickup */
+
+position: absolute;
+width: 43px;
+height: 15px;
+left: 86px;
+top: 217px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 700;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+
+/* Rectangle 5 */
+
+position: absolute;
+width: 56px;
+height: 27px;
+left: 148px;
+top: 211px;
+
+background: #0000FF;
+
+
+/* Dropbox */
+
+position: absolute;
+width: 50px;
+height: 15px;
+left: 151px;
+top: 216px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 700;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+
+/* Rectangle 6 */
+
+position: absolute;
+width: 71px;
+height: 27px;
+left: 211px;
+top: 211px;
+
+background: #0000FF;
+
+
+/* paychex */
+
+position: absolute;
+width: 50px;
+height: 15px;
+left: 219px;
+top: 217px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 700;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+
+/* Rectangle 7 */
+
+position: absolute;
+width: 71px;
+height: 27px;
+left: 291px;
+top: 210px;
+
+background: #0000FF;
+
+
+/* elastic */
+
+position: absolute;
+width: 40px;
+height: 15px;
+left: 303px;
+top: 217px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 700;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+
+/* Rectangle 8 */
+
+position: absolute;
+width: 73px;
+height: 27px;
+left: 372px;
+top: 210px;
+
+background: #0000FF;
+
+
+/* stripe */
+
+position: absolute;
+width: 35px;
+height: 15px;
+left: 384px;
+top: 213px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 700;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+
+/* this is my contact tel:+250 785786547 */
+
+position: absolute;
+width: 228px;
+height: 15px;
+left: 35px;
+top: 256px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 700;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+color: #000000;
+
+
+
+/* Home */
+
+position: absolute;
+width: 57px;
+height: 35px;
+left: 16px;
+top: 2px;
+
+background: url(.png);
+
+
+/* Share */
+
+position: absolute;
+width: 35px;
+height: 27px;
+left: 483px;
+top: 272px;
+
+background: url(.png);
+
+
+/* Facebook */
+
+position: absolute;
+width: 28px;
+height: 28px;
+left: 275px;
+top: 250px;
+
+background: url(.png);
+
+
+/* Instagram */
+
+position: absolute;
+width: 24px;
+height: 26px;
+left: 315px;
+top: 251px;
+
+background: url(.png);
+
+
+/* LinkedIn */
+
+position: absolute;
+width: 30px;
+height: 26px;
+left: 351px;
+top: 251px;
+
+background: url(.png);
+
+
+/* Contacts */
+
+position: absolute;
+width: 27px;
+height: 22px;
+left: 277px;
+top: 7px;
+
+background: url(.png);
+
+
+/* Gmail Logo */
+
+position: absolute;
+width: 27px;
+height: 23px;
+left: 188px;
+top: 8px;
+
+background: url(.png);
+
+
+/* Telegram App */
+
+position: absolute;
+width: 25px;
+height: 24px;
+left: 107px;
+top: 8px;
+
+background: url(.png);
+
+
+/* X */
+
+position: absolute;
+width: 26px;
+height: 28px;
+left: 448px;
+top: 272px;
+
+background: url(.png);
+
+
+/* Cursor */
+
+position: absolute;
+width: 24px;
+height: 16px;
+left: 537px;
+top: 14px;
+
+background: url(.png);
+
+
+/* Clock */
+
+position: absolute;
+width: 25px;
+height: 22px;
+left: 386px;
+top: 10px;
+
+background: url(.png);
+
+
+/* Rectangle 9 */
+
+position: absolute;
+width: 137px;
+height: 27px;
+left: 456px;
+top: 210px;
+
+background: #008000;
+
+
+/* Let’s get started */
+
+position: absolute;
+width: 137px;
+height: 19px;
+left: 456px;
+top: 215px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 900;
+font-size: 16px;
+line-height: 19px;
+
+color: #FFFFFF;
+
+
+
+/* Search */
+
+position: absolute;
+width: 20px;
+height: 22px;
+left: 464px;
+top: 9px;
+
+background: url(.png);
+
